@@ -1,0 +1,11 @@
+# August 2026: The Wire, Pickleball, and Punchbowl Falls
+
+* **The Wire:** In August, I watched all five seasons of *The Wire*. I thought it depicted a somewhat accurate account of American culture, politics, crime, drugs, corruption, law enforcement, the legal system, and the education system. It also showed “the Dickensian aspect” and the very human situations we find ourselves in: a broken system filled with broken people, with one person trying to do the right thing while the whole system works against the good guys. One lesson I took from the show is that even when you’re trying to be the good guy, you don’t come out unfazed. Even the upright Police Commissioner Cedric Daniels has to leave his job to protect the people he cares about. Those at the top have to learn to live with the moral gray or fall on their sword. I missed the show when it ended. While I was watching it, the characters felt like my friends. The scenes made it feel like you were right there next to them.
+
+* **Friends & Family:** I’ve also been walking with Uncle Ernest to Starbucks each week. We usually spend about three hours together. There has been a lot of coconut matcha and banana bread.
+
+* **Pickleball:** I started playing pickleball pretty strongly and joined the Gladstone Pickleball Club at Max Patterson Park. There is a lot of positivity, and I find myself learning and improving every time I play. The difficult part is when some of the aunties start micromanaging you. I can see how hard it can be for beginners when three different voices are giving them instructions and making them second-guess their actions. Pickleball is also a lot more tiring than I thought it would be, but I like being outdoors and enjoying nature while playing. Overall, it has been great. I’ve made a few new friends, and now I’m debating whether I want to keep investing in the sport since I plan to go overseas next year.
+
+* **Punchbowl Falls:** The highlight of August was going to Punchbowl Falls with James and Kevin. We went swimming, and I had no idea how much pressure and power the waterfall would have when it hit me as I went underneath it. It was a good hike, followed by lots of smiles from people enjoying the natural outdoors. We also got some great pictures for the gram.
+
+* **September:** Now it’s September 3. It has been raining, and it feels like Winter is coming.
